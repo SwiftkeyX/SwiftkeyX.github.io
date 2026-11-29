@@ -31,9 +31,3 @@ Already has `ms3-battle.gif` as a stand-in, so this one is the lowest priority.
 - **8–18 s** A **chained combo** (2–3 hits from the FSM). You dodge-roll through one hit.
 - **18–25 s** You land hits and the boss health bar drops.
 - Bonus clip `souls-hitbox.mp4` (5–8 s, Scene view): the same attack with **hitbox gizmos visible**, showing the collider turning on only during the active frames.
-
-## 3. Farming sidescroller → `farming-loop.mp4`
-- **0–6 s** Pick up items and see them land in the hotbar.
-- **6–12 s** Open the backpack and drag/stack items. Craft a Storage Chest from 10 lumber.
-- **12–18 s** Place the chest. Walk into the time-hop trigger so the clock and new-day banner change.
-- **18–25 s** Wand vs slime: shoot it, and the slime chases and attacks.
