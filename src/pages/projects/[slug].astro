@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MediaTile from '../../components/MediaTile.astro';
+import Lightbox from '../../components/Lightbox.astro';
 
 export async function getStaticPaths() {
   const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
@@ -35,10 +36,11 @@ const base = import.meta.env.BASE_URL;
   </div>
 
   <aside class="tldr">
-    <h2>What I built</h2>
+    <h2>{d.highlightsTitle ?? 'What I built'}</h2>
     <ul>
       {d.highlights.map((h) => <li>{h}</li>)}
     </ul>
+    {d.why && <><h2>Why is it good?</h2>{d.why.lead && <p>{d.why.lead}</p>}<ul>{d.why.points.map((w) => <li>{w}</li>)}</ul></>}
     <ul class="chips">
       {d.tech.map((t) => <li>{t}</li>)}
     </ul>
@@ -49,4 +51,6 @@ const base = import.meta.env.BASE_URL;
   </article>
 
   <p><a href={`${base}projects/${next.id}/`}>Next project: {next.data.title} →</a></p>
+
+  <Lightbox />
 </Base>

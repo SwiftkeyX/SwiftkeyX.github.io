@@ -1,0 +1,41 @@
+---
+// Click a clip in a .hero-grid to see it big. Click anywhere or press Esc to close.
+---
+
+<dialog class="lightbox" aria-label="Enlarged clip">
+  <img alt="" />
+  <p></p>
+</dialog>
+
+<style is:global>
+  /* three clips that stay in one row, until a phone is too narrow for them */
+  @media (max-width: 900px) {
+    .prose .hero-grid.clip-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 600px) {
+    .prose .hero-grid.clip-row { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+<script>
+  const box = document.querySelector<HTMLDialogElement>('dialog.lightbox')!;
+  const big = box.querySelector('img')!;
+  const caption = box.querySelector('p')!;
+
+  document.querySelectorAll<HTMLImageElement>('.hero-cell img').forEach((gif) => {
+    const open = () => {
+      big.src = gif.src;
+      big.alt = gif.alt;
+      caption.textContent = gif.alt;
+      box.showModal();
+    };
+    gif.tabIndex = 0;
+    gif.setAttribute('role', 'button');
+    gif.addEventListener('click', open);
+    gif.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+    });
+  });
+
+  box.addEventListener('click', () => box.close());
+</script>

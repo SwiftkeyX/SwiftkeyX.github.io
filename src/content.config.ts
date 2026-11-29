@@ -11,6 +11,8 @@ const projects = defineCollection({
     tagline: z.string(),         // one line for the card + page hero
     tech: z.array(z.string()),
     highlights: z.array(z.string()).max(4),
+    highlightsTitle: z.string().optional(), // heading above the highlights, "What I built" when omitted
+    why: z.object({ lead: z.string().optional(), points: z.array(z.string()) }).optional(), // "Why is it good?" under the highlights
     itch: z.string().url().optional(),   // omit when there's no public build yet
     github: z.string().url(),
     itchUploadId: z.string().optional(), // id from itch's HTML5 build, used for the click-to-play embed
