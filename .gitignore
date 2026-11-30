@@ -3,11 +3,3 @@ dist/
 .astro/
 .DS_Store
 
-# AetherWizardLife studio material — kept local until the studio signs off.
-# These hold Vonder Games source code (GitHub diff screenshots, commit SHAs,
-# internal class names), so they must not reach this public repo. The deploy
-# workflow builds from source, so the page is simply absent from the live site.
-# To publish: drop these lines, restore the link in src/pages/index.astro.
-/src/pages/projects/awl/
-/src/extra/awl-performance.md
-/public/media/awl-leak-*.png

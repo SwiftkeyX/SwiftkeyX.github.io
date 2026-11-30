@@ -1,0 +1,27 @@
+---
+// The memory-leak write-up for the AWL studio project.
+// Not linked from the index yet: the code shown here belongs to the studio, and
+// publishing it is pending sign-off. Link it from the project card once cleared.
+import Base from '../../../layouts/Base.astro';
+import { Content } from '../../../extra/awl-performance.md';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base
+  title="AetherWizardLife · Fixing memory leaks with the Memory Profiler"
+  description="Finding and fixing what held memory in a commercial Unity project: Addressables handles that were never released, a static instance that survived being destroyed, and a character atlas loaded all at once."
+>
+  <a class="back" href={`${base}#experience`}>← Experience</a>
+
+  <section class="proj-hero">
+    <p class="kind">AetherWizardLife · Vonder Games · Unity</p>
+    <h1>Fixing memory leaks with the Memory Profiler</h1>
+  </section>
+
+  <article class="prose">
+    <Content />
+  </article>
+
+  <p><a href={`${base}#experience`}>← Back to experience</a></p>
+</Base>

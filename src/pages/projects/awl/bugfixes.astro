@@ -1,0 +1,26 @@
+---
+// The gameplay bug write-up for the AWL studio project.
+// Cleared for publishing by the studio, same as the memory-leak page.
+import Base from '../../../layouts/Base.astro';
+import { Content } from '../../../extra/awl-bugfixes.md';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base
+  title="AetherWizardLife · How I fixed the bugs"
+  description="Two gameplay bugs in a commercial Unity project: a race that could instantiate the player twice, and dungeon sub-levels that never loaded because they ran through a different manager class."
+>
+  <a class="back" href={`${base}#experience`}>← Experience</a>
+
+  <section class="proj-hero">
+    <p class="kind">AetherWizardLife · Vonder Games · Unity</p>
+    <h1>How I fixed the bugs</h1>
+  </section>
+
+  <article class="prose">
+    <Content />
+  </article>
+
+  <p><a href={`${base}#experience`}>← Back to experience</a></p>
+</Base>
