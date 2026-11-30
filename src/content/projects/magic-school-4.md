@@ -15,14 +15,15 @@ why:
     - The hex movement is iterated enough that it was working correctly most of the time.
     - The skill system is reusable so a new hero is one new class built from existing parts, so heroes are quick to make.
     - The skill system is also flexible so it’s easy to make a hero skill different from existing one which is essential for making a auto-chess not feel redundant.
-itch: https://switftkeyx.itch.io/magicschool3
+itch: https://switftkeyx.itch.io/magicschool4
 github: https://github.com/SwiftkeyX/Magic-School-4
-itchUploadId: "19055895"
-poster: /media/ms3-battle.gif
+itchUploadId: "20926535"
+clip: /media/ms4-battle.mp4
+poster: /media/ms4-battle.jpg
 accent: "#3c4a8a"
 ---
 
-> The clip above and the itch.io build are from the earlier version of this game, Magic School 3. The code on this page is Magic School 4.
+> Some heroes in the examples below aren't in the [playable version](https://switftkeyx.itch.io/magicschool4).
 
 ## What the skill system can do
 
@@ -65,9 +66,9 @@ Ten heroes, each showing one thing the system can do. Click a name for the code.
 <p>Each auto attack picks a new random enemy, no repeats.</p>
 </div>
 <div class="hero-cell">
-<p class="hero-name"><a href="https://github.com/SwiftkeyX/Magic-School-4/blob/bf8234d/Assets/Scripts/Skills/Library/Build/TrollSkill.cs"><b>Troll</b></a></p>
-<img src="/media/ms4-skill-troll.gif" alt="Troll: Every enemy death gives him bonus health and heals him." loading="lazy" width="640" height="360">
-<p>Every enemy death gives him bonus health and heals him.</p>
+<p class="hero-name"><a href="https://github.com/SwiftkeyX/Magic-School-4/blob/32f6a40/Assets/Scripts/Skills/Library/Build/TrollSkill.cs"><b>Troll</b></a></p>
+<img src="/media/ms4-skill-troll.gif" alt="Troll: When an ally on his mark kills an enemy, he gains bonus health and heals." loading="lazy" width="640" height="360">
+<p>When an ally on his mark kills an enemy, he gains bonus health and heals.</p>
 </div>
 <div class="hero-cell">
 <p class="hero-name"><a href="https://github.com/SwiftkeyX/Magic-School-4/blob/bf8234d/Assets/Scripts/Skills/Library/Build/BigSlimeSkill.cs"><b>Big Slime</b></a></p>
