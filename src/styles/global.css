@@ -161,11 +161,15 @@ img, video, svg { max-width: 100%; height: auto; display: block; }
 .chips li { font-size: 12.5px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; color: var(--ink-soft); background: var(--bg); }
 
 /* ---------- Experience / skills ---------- */
-.entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; margin-bottom: 8px; }
+.entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; }
+/* Entries run long enough that 8px read as one block; separate them with space and a rule. */
+.entry + .entry { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--line); }
 .entry h3 { margin: 0; font-size: 18px; font-weight: 700; }
 .entry .when { color: var(--link); font-size: 15px; white-space: nowrap; }
 .entry p { grid-column: 1 / -1; margin: 4px 0 0; color: var(--ink-soft); }
 .entry ul { grid-column: 1 / -1; margin: 8px 0 0; padding-left: 18px; }
+.entry h4 { grid-column: 1 / -1; margin: 16px 0 0; font-size: 15px; font-weight: 700; letter-spacing: 0.02em; }
+.entry h4 + ul, .entry h4 + p { margin-top: 4px; }
 
 .skills { display: grid; grid-template-columns: 150px 1fr; gap: 8px 20px; margin: 0; }
 .skills dt { font-weight: 600; }

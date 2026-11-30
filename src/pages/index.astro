@@ -48,6 +48,39 @@ const base = import.meta.env.BASE_URL;
 
   <h2 class="section-title" id="experience">Experience</h2>
   <div class="entry">
+    <h3>Gameplay Programmer (Intern) — Vonder Games</h3>
+    <span class="when">Oct 2026 – present</span>
+    <p>
+      Working on a game <code>AetherWizardLife</code>, a 2D RPG cozy game that was inspired
+      by <code>Harvest Moon</code> and <code>Stardew Valley</code> but with the magic theme.
+    </p>
+
+    <h4>Memory performance</h4>
+    <p>
+      Used Unity's <strong>Memory Profiler</strong> to find what was holding memory between levels, then fixed
+      three separate causes:
+    </p>
+    <h4>Developer tooling — the cheat panel</h4>
+    <p>
+      The cheat tool lets the team manipulate the game by spawning item for free, adjust the time, warp anywhere
+      in the game to test the game easier.
+    </p>
+    <ul>
+      <li>Add warp button per level allowing the user to teleport inside each level.</li>
+      <li>
+        Rebuilt the warp panel to <strong>bake that list from the level prefabs themselves</strong>, so the
+        panel can't go stale silently.
+      </li>
+      <li>Add follower panel to the tool for changing the follower color.</li>
+    </ul>
+
+    <h4>Gameplay fixes</h4>
+    <ul>
+      <li>A race condition that could instantiate the player twice.</li>
+      <li>Dungeons failing to load when the player warped there.</li>
+    </ul>
+  </div>
+  <div class="entry">
     <h3>Software Developer (Intern) — Office of Computer Service, Kasetsart University</h3>
     <span class="when">Apr 2025 – May 2025</span>
     <p>
