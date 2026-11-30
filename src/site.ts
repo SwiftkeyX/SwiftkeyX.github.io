@@ -1,5 +1,5 @@
-// Single place for personal details. Phone number deliberately not here — it lives only in the PDF.
-const base = import.meta.env.BASE_URL;
+// Single place for personal details. Nothing here that isn't meant to be public:
+// the résumé PDF was removed from the site, so no phone number is published.
 
 export const site = {
   name: 'Pasit Pisanucaraleadkul',
@@ -9,5 +9,4 @@ export const site = {
   github: 'https://github.com/SwiftkeyX',
   itch: 'https://switftkeyx.itch.io',
   linkedin: '' as string, // TODO: paste LinkedIn URL if you have one
-  resume: `${base}resume-pasit-pisanucaraleadkul.pdf`,
 };
