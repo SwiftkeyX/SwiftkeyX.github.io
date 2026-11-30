@@ -106,6 +106,4 @@ the hero calls a **hook** on its skill, and each skill overrides only the hooks 
 
 How a hero moves across the hex board during a fight: pick a target, ask A\* for one step, decide whether to take it, then reserve and walk.
 
-**One-line version:** pick the nearest enemy by steps → A\* gives one step around anything reserved → take it, unless an enemy is coming to you or it's a detour worth waiting a moment for → reserve the hex → slide there → ask again.
-
 <a class="btn" href="/projects/magic-school-4/pathfinding/">How the A* pathfinding works, step by step →</a>
