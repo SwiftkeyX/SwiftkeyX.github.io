@@ -56,5 +56,3 @@ The "maybe wait" case depends on what the blocking ally is doing:
 4. **Repeat.** It immediately asks again: can I attack now? If not, what's my next step?
 
 **When does the old hex get freed?** A hero holds exactly one reservation. When it reserves the next hex, its old hex is released at that moment, so another hero can start moving into it while this one is still walking out. When it arrives, the reservation it already holds simply becomes the hex it stands on.
-
-**One-line version:** pick the nearest enemy by steps → A\* gives one step around anything reserved → take it, unless an enemy is coming to you or it's a detour worth waiting a moment for → reserve the hex → slide there → ask again.
