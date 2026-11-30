@@ -1,6 +1,6 @@
 ## A race condition that could instantiate the player twice.
 
-[`90454b187`](https://github.com/vonder-games-thailand/2026-AWL/commit/90454b187) — [Update] Guard instantiate player while already instantiating one.
+`90454b187` — [Update] Guard instantiate player while already instantiating one.
 
 Problem:
 
@@ -16,7 +16,7 @@ Guard that in `InstantiatePlayer()` by letting the player finish loading first b
 
 ## Dungeons failing to load when the player warped there.
 
-[`c6e74a40d`](https://github.com/vonder-games-thailand/2026-AWL/commit/c6e74a40d) — [FIX] The dungeon don't load when player warp there.
+`c6e74a40d` — [FIX] The dungeon don't load when player warp there.
 
 Problem:
 
